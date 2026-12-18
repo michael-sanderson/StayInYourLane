@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: StayInYourLane
+## Notes: Automatically tracks quests for your current zone, lowest level first, in a clean compact tracker.
+## Author: Michael Matthews
+## X-License: MIT
+## Version: 1.5.7-test
+## IconTexture: Interface\AddOns\StayInYourLane\Media\Icon.tga
+## OptionalDeps: TomTom
+## SavedVariables: StayInYourLaneDB
+
+WatchHelpers.lua
+TrackerUI.lua
+MinimapButton.lua
+StayInYourLane.lua
