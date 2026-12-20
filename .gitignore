@@ -1,0 +1,14 @@
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.zip
+*.bak
+*.tmp
+*.log
+dist/
+build/
+WTF/
+SavedVariables/

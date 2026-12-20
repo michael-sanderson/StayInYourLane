@@ -34,7 +34,7 @@ local function UpdateDragPosition()
 end
 
 local about
-local GITHUB_URL = "[link coming soon]"
+local GITHUB_URL = "https://github.com/michael-sanderson/StayInYourLane"
 local PAYPAL_URL = "https://paypal.me/icikle"
 
 function ns.Minimap.ShowAbout()

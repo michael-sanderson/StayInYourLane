@@ -1,3 +1,29 @@
+## 1.6.0 — Initial Public Release
+
+The first public release of StayInYourLane, an opinionated, lightweight, region-focused quest tracker.
+
+### Features
+- Automatic regional quest tracking based on objective and hand-in locations.
+- Collapsible neighbouring dungeon quest panel.
+- Automatic dungeon tracking when entering instances.
+- Quest ordering by level and elite quest indicators.
+- Optional TomTom waypoint integration.
+- Clickable quest items with cooldown indicators.
+- Timed quest countdowns.
+- Regional quest progress summaries.
+- Regional completion and cross-region hand-in notifications.
+- Movable minimap button and structured About window.
+- Diagnostic commands with copyable debugging output.
+
+### Tracking improvements
+- Protection against cross-region map marker leakage.
+- Dungeon entrance and instance differentiation.
+- Support for alternate dungeon names.
+- Additional dungeon quest detection using map information and objective text.
+
+### Known limitations
+Quest routing depends on information provided by the game client. Multi-region objectives and quests with incomplete location data may occasionally require additional handling.
+
 ## 1.5.7-test
 - Add a structured Known limitations section and diagnostic guidance to About.
 - Add the optional PayPal donation link and update the README.

@@ -1,4 +1,4 @@
-# StayInYourLane 1.5.7-test
+# StayInYourLane 1.6.0
 
 An opinionated, region-focused quest tracker for World of Warcraft. Automatically displays relevant quests, lowest level first, with a collapsible nearby dungeon column. Quest routing uses client-provided objective/map data; TomTom is optional.
 
@@ -17,7 +17,7 @@ Extract the StayInYourLane folder into the target client's Interface/AddOns dire
 ## Compatibility
 Interface 16001 is retained from the supplied source. Confirm the exact target client and interface number before publishing. English dungeon-header aliases are included; other locales are not verified. TomTom is optional.
 
-GitHub: coming soon.
+GitHub:https://github.com/michael-sanderson/StayInYourLane
 
 Optional donations: [PayPal](https://paypal.me/icikle).
 

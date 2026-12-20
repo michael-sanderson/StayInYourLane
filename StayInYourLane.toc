@@ -3,7 +3,7 @@
 ## Notes: Automatically tracks quests for your current zone, lowest level first, in a clean compact tracker.
 ## Author: Michael Matthews
 ## X-License: MIT
-## Version: 1.5.7-test
+## Version: 1.6.0
 ## IconTexture: Interface\AddOns\StayInYourLane\Media\Icon.tga
 ## OptionalDeps: TomTom
 ## SavedVariables: StayInYourLaneDB
